@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "MyGym2",
+    "slug": "mygym2",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "mygym2",
+    "userInterfaceStyle": "dark",
+    "ios": { "supportsTablet": false, "bundleIdentifier": "com.mygym2.app" },
+    "android": { "adaptiveIcon": { "backgroundColor": "#0f0f0f" }, "package": "com.mygym2.app" },
+    "plugins": ["expo-router"]
+  }
+}

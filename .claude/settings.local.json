@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__09975241-d6f8-42f4-9c2a-73561caf5746__get_design_context",
+      "Bash(gh repo *)",
+      "Bash(npm install *)",
+      "Bash(npm show *)",
+      "Bash(python3 -c \"import sys,json; vs=json.load\\(sys.stdin\\); print\\([v for v in vs if v.startswith\\('18'\\)][-3:]\\)\")",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)"
+    ]
+  }
+}
